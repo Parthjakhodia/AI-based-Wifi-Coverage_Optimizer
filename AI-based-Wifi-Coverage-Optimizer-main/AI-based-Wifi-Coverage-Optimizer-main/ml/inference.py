@@ -9,14 +9,12 @@ from __future__ import annotations
 from dataclasses import dataclass
 from pathlib import Path
 import time
-from typing import Any
-import warnings
 
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 
-from core.layout import Layout, Point, Router, wall_pieces
+from core.layout import Layout, Router, wall_pieces
 from core.propagation import (
     PropagationResult, _resolve_router, _load_coefficients, _make_grid, _targets_from_axes,
     _wall_loss_many, free_space_path_loss_db, predict_rssi_grid,

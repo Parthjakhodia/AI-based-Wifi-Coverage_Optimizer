@@ -19,7 +19,7 @@ from typing import Any, Callable, Mapping, Sequence
 
 import numpy as np
 
-from core.layout import Layout, Point, Router, detect_rooms, point_in_polygon
+from core.layout import Layout, Router, detect_rooms, point_in_polygon
 from core.network import analyze_network
 from core.propagation import predict_multi_router, predict_rssi_grid
 from ml.inference import predict_rssi

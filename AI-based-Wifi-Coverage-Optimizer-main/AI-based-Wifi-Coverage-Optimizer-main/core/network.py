@@ -8,7 +8,7 @@ CSMA/CA contention behavior of real Wi-Fi networks. See NETWORK.md.
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import Mapping, Sequence
+from typing import Sequence
 
 import numpy as np
 

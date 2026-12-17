@@ -1,4 +1,5 @@
-import argparse,json
+import argparse
+import json
 from core.calibration import load_measurements_csv
 p=argparse.ArgumentParser();p.add_argument('csv');p.add_argument('--output',default='measurements.json');a=p.parse_args()
 rows=load_measurements_csv(a.csv)

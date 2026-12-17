@@ -1,6 +1,6 @@
 import unittest
 import numpy as np
-from core.calibration import fit_global_parameters, ResidualKriging, calibrate_layout
+from core.calibration import fit_global_parameters, ResidualKriging
 
 class CalibrationTests(unittest.TestCase):
  def test_fit_synthetic_known_truth_and_loo(self):

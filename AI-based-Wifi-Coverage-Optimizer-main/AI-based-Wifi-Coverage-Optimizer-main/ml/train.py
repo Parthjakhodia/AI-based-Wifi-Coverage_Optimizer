@@ -21,7 +21,7 @@ import sys
 import tempfile
 import time
 import traceback
-from typing import Any, Iterable
+from typing import Any
 
 import numpy as np
 
@@ -29,7 +29,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from ml.training_data import DEFAULT_DATASETS, NPZShardDataset, iter_records
+from ml.training_data import DEFAULT_DATASETS, NPZShardDataset
 
 
 def _torch_modules():

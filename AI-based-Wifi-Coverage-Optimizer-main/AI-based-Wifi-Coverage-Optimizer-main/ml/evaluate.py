@@ -19,10 +19,10 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from core.layout import Layout, Point, wall_pieces
-from core.propagation import predict_rssi_grid, free_space_path_loss_db, _wall_loss_many, _load_coefficients, _make_grid, _targets_from_axes
+from core.layout import Layout, wall_pieces
+from core.propagation import predict_rssi_grid
 from ml.make_dataset import _canvas_geometry
-from ml.training_data import DEFAULT_DATASETS, NPZShardDataset, free_space_rssi_dbm, iter_records
+from ml.training_data import DEFAULT_DATASETS, free_space_rssi_dbm, iter_records
 
 DEAD_ZONE_THRESHOLD_DBM = -85.0
 FIXED_WALL_LOSS_DB = 5.0

@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-import json
 from pathlib import Path
 import tempfile
 import unittest
@@ -9,7 +8,7 @@ from core.layout import (
     Layout, Point, Wall, Opening, detect_rooms, point_in_polygon,
     segment_intersection, split_wall_at_openings,
 )
-from core.presets import PRESET_NAMES, build_preset
+from core.presets import build_preset
 
 ROOT = Path(__file__).resolve().parents[1]
 

@@ -10,7 +10,7 @@ from dataclasses import dataclass, field, replace
 import json
 import math
 from pathlib import Path
-from typing import Any, Iterable, Sequence
+from typing import Any, Sequence
 
 from .validation import validate_layout
 

@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from core.layout import Layout, Router, wall_pieces
+from core.layout import Layout, wall_pieces
 from core.network import analyze_network
 from core.presets import load_preset
 from core.propagation import predict_multi_router

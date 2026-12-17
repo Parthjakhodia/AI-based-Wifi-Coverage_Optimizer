@@ -1,11 +1,10 @@
 from __future__ import annotations
 
 import unittest
-from pathlib import Path
 
 import numpy as np
 
-from core.layout import Layout, Router
+from core.layout import Layout
 from core.propagation import (
     discover_doorway_virtual_sources,
     free_space_path_loss_db,

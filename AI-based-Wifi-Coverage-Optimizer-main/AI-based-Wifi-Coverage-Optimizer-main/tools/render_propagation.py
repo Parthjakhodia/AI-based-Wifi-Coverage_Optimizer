@@ -4,7 +4,6 @@ Uses NumPy and Python's zlib/struct PNG writer; no Matplotlib/Pillow dependency.
 """
 from __future__ import annotations
 
-import math
 from pathlib import Path
 import struct
 import sys

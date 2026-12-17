@@ -4,7 +4,8 @@ RSSI measurements are observations, not ground truth unless collected with a
 calibrated receiver. Fit parameters are global empirical corrections.
 """
 from __future__ import annotations
-import csv, json, math
+import csv
+import math
 from pathlib import Path
 from typing import Any, Iterable
 import numpy as np

@@ -2,7 +2,12 @@
 Usage: python tools/survey_windows.py --x 2.4 --y 5.1 --output survey.csv
 CSV phone imports use tools/import_survey_csv.py or core.calibration.load_measurements_csv.
 """
-import argparse,csv,platform,re,subprocess,sys
+import argparse
+import csv
+import platform
+import re
+import subprocess
+import sys
 from datetime import datetime,timezone
 from pathlib import Path
 
@@ -26,7 +31,7 @@ def main():
     row={"timestamp_utc":datetime.now(timezone.utc).isoformat(),"x":args.x,"y":args.y,"rssi_dbm":signal['rssi_dbm'],"signal_percent":signal['signal_percent'],"signal_is_approximate":True,"band_ghz":args.band_ghz,"tx_power_dbm":args.tx_power_dbm,"distance_m":args.distance_m,"wall_loss_db":args.wall_loss_db,"layout_id":args.layout_id,"ssid":signal['ssid'],"interface":signal['interface'],"source":signal['source']}
     path=Path(args.output); path.parent.mkdir(parents=True,exist_ok=True); exists=path.exists()
     with path.open('a',newline='',encoding='utf-8') as f:
-        w=csv.DictWriter(f,fieldnames=row.keys());
+        w=csv.DictWriter(f,fieldnames=row.keys())
         if not exists: w.writeheader()
         w.writerow(row)
     print(f"Logged {row['signal_percent']}% signal as approximately {row['rssi_dbm']:.1f} dBm at ({args.x:.2f}, {args.y:.2f}) m to {path}")

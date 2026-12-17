@@ -12,12 +12,12 @@ from __future__ import annotations
 from dataclasses import dataclass
 import math
 from pathlib import Path
-from typing import Iterable, Mapping, Sequence
+from typing import Mapping, Sequence
 
 import numpy as np
 from scipy.ndimage import gaussian_filter
 
-from .layout import Layout, Opening, Point, Router, WallPiece, wall_pieces
+from .layout import Layout, Point, Router, WallPiece, wall_pieces
 from .validation import MATERIALS_PATH
 
 _EPS = 1e-10

@@ -4,7 +4,6 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from core.layout import Layout
 from core.presets import load_preset
 from optimizer.engine import candidate_positions, optimize_layout
 from services.service import ServiceError, WifiTwinService
